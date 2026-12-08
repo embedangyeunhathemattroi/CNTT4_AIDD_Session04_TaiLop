@@ -1,0 +1,41 @@
+{
+  "nextId": 8,
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Đặt phòng họp",
+      "done": true,
+      "due": null
+    },
+    {
+      "id": 2,
+      "title": "Gửi lịch demo cho khách",
+      "done": false,
+      "due": "2026-12-10"
+    },
+    {
+      "id": 3,
+      "title": "In tài liệu demo",
+      "done": false,
+      "due": null
+    },
+    {
+      "id": 4,
+      "title": "Họp khách hàng Minh Phát",
+      "done": false,
+      "due": "2026-12-12"
+    },
+    {
+      "id": 6,
+      "title": "Đặt xe đón khách",
+      "done": false,
+      "due": "2026-12-12"
+    },
+    {
+      "id": 7,
+      "title": "Chuẩn bị phòng demo",
+      "done": true,
+      "due": null
+    }
+  ]
+}

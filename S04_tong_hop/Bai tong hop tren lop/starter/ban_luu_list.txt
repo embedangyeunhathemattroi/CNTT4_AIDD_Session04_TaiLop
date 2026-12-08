@@ -1,0 +1,6 @@
+#1 [x] Đặt phòng họp
+#2 [ ] Gửi lịch demo cho khách (hạn 2026-12-10)
+#3 [ ] In tài liệu demo
+#4 [ ] Họp khách hàng Minh Phát (hạn 2026-12-12)
+#6 [ ] Đặt xe đón khách (hạn 2026-12-12)
+#7 [x] Chuẩn bị phòng demo
